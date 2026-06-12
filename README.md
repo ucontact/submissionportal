@@ -1,6 +1,6 @@
 # uContact Support Portal
 
-Internal portal for technical issues and dialer list requests.
+Internal portal for submitting uContact issues and dialer list requests.
 
 - Leads select their country and name; their title is filled automatically.
 - Managers sign in separately at `/manager/login` using credentials from `.env`.
